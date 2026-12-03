@@ -7,6 +7,8 @@ password to the grave — and quits its unpaid job as the owner's
 IT department.
 
 Deterministic: same input file always produces the same bytes out.
+No clock, no randomness, no network — the output depends only on
+the entry file, so two runs in any order are byte-identical.
 """
 
 import os
